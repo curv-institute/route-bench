@@ -1,0 +1,66 @@
+{
+  "AnswerAcc": 0.255,
+  "GroundedAcc": 0.02,
+  "ToolTraceAcc": 0.41,
+  "EvidenceRecall": 0.3325,
+  "ToolUnderuseRate": 0.6864406779661016,
+  "ToolOveruseRate": 0.0,
+  "AccByPosition": {
+    "Acc@0.0-0.2": 0.15,
+    "Acc@0.2-0.4": 0.23255813953488372,
+    "Acc@0.4-0.6": 0.3142857142857143,
+    "Acc@0.6-0.8": 0.2857142857142857,
+    "Acc@0.8-1.0": 0.2978723404255319
+  },
+  "DegradationSlope": 0.16072923011612514,
+  "BySkill": {
+    "date_arithmetic": {
+      "AnswerAcc": 0.0,
+      "GroundedAcc": 0.0,
+      "EvidenceRecall": 0.46296296296296297,
+      "Count": 27
+    },
+    "comparison": {
+      "AnswerAcc": 0.0,
+      "GroundedAcc": 0.0,
+      "EvidenceRecall": 0.3076923076923077,
+      "Count": 26
+    },
+    "unit_conversion": {
+      "AnswerAcc": 0.0,
+      "GroundedAcc": 0.0,
+      "EvidenceRecall": 0.5625,
+      "Count": 24
+    },
+    "arithmetic": {
+      "AnswerAcc": 0.05263157894736842,
+      "GroundedAcc": 0.0,
+      "EvidenceRecall": 0.23684210526315788,
+      "Count": 19
+    },
+    "pattern_matching": {
+      "AnswerAcc": 0.3333333333333333,
+      "GroundedAcc": 0.0,
+      "EvidenceRecall": 0.22916666666666666,
+      "Count": 24
+    },
+    "string_transform": {
+      "AnswerAcc": 0.7272727272727273,
+      "GroundedAcc": 0.0,
+      "EvidenceRecall": 0.36363636363636365,
+      "Count": 22
+    },
+    "logical_entailment": {
+      "AnswerAcc": 0.5714285714285714,
+      "GroundedAcc": 0.07142857142857142,
+      "EvidenceRecall": 0.3392857142857143,
+      "Count": 28
+    },
+    "table_join": {
+      "AnswerAcc": 0.3333333333333333,
+      "GroundedAcc": 0.06666666666666667,
+      "EvidenceRecall": 0.16666666666666666,
+      "Count": 30
+    }
+  }
+}

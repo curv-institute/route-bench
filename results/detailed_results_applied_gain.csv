@@ -1,0 +1,201 @@
+id,skill,evidence_position,answer_correct,grounded_correct,tool_trace_correct,evidence_recall,tool_underuse,tool_overuse,pred_answer,gt_answer
+RB-UNI-00777,unit_conversion,0.8142,False,False,False,1.0,True,False,The Unit weighs/measures 10.02 kg in the target unit system (pounds).,22.09
+RB-DAT-00508,date_arithmetic,0.8252,False,False,False,0.5,True,False,2022-06-25,2022-05-16
+RB-COM-00896,comparison,0.0561,False,False,False,0.0,True,False,,Leo Davis by 366
+RB-COM-00923,comparison,0.3703,False,False,False,1.0,True,False,The project count for Emma Miller is 580 and for Olivia Taylor is 583. The difference is 3 projects.,Olivia Taylor by 3
+RB-ARI-00034,arithmetic,0.2006,False,False,False,0.5,True,False,"Victor Johnson processed 24/58 = 0.4172413793103448 units per quarter. To find the annual projection, multiply this value by 4.",-34
+RB-TAB-00484,table_join,0.6991,False,False,True,0.0,False,False,,"$131,000"
+RB-ARI-00086,arithmetic,0.2294,False,False,False,0.0,True,False,,12880
+RB-UNI-00751,unit_conversion,0.0945,False,False,False,0.5,True,False,The Unit weighs/measures 23 kg in the target unit system (pounds).,50.71
+RB-LOG-00355,logical_entailment,0.7121,False,False,True,0.0,False,False,,R&D
+RB-DAT-00524,date_arithmetic,0.5868,False,False,False,0.5,False,False,<new_date>,2022-08-20
+RB-STR-00185,string_transform,0.7906,True,False,False,0.5,True,False,the passphrase is 'nathan frank sam',nathan frank sam
+RB-UNI-00810,unit_conversion,0.753,False,False,False,0.0,True,False,,19.69
+RB-TAB-00419,table_join,0.2001,True,False,True,0.5,False,False,"$131,000","$131,000"
+RB-DAT-00616,date_arithmetic,0.3389,False,False,False,0.0,True,False,,2022-09-29
+RB-PAT-00683,pattern_matching,0.9553,False,False,True,0.0,False,False,The contact information for Victor Smith is alice@zetaholdings.com.,ID79342
+RB-DAT-00502,date_arithmetic,0.1349,False,False,False,0.0,True,False,,2020-08-23
+RB-UNI-00761,unit_conversion,0.8246,False,False,False,0.0,True,False,"The System weighs/measures 670 kg according to the quarterly review reports for Sales and Finance, and the note from Epsilon Ltd. Therefore, no unit conversion is needed.",1477.1
+RB-ARI-00050,arithmetic,0.1434,False,False,False,0.0,True,False,,16554
+RB-PAT-00733,pattern_matching,0.2589,False,False,True,0.0,False,False,The contact information for Xavier Williams is stored in memory with ID M011 and contact email address xavier.smith@example.com.,ID37958
+RB-LOG-00337,logical_entailment,0.9025,True,True,True,1.0,False,False,"The policy document states that if someone works in Finance at Gamma Tech, they report to Legal. Since Maria Smith is a Finance lead at Gamma Tech, she reports to Legal.",Legal
+RB-TAB-00451,table_join,0.6312,False,False,True,0.0,False,False,,"$102,000"
+RB-UNI-00791,unit_conversion,0.7172,False,False,False,0.5,False,False,The Device weighs/measures approximately 561.6 miles.,566.07
+RB-LOG-00351,logical_entailment,0.8795,True,False,True,0.5,False,False,"The policy document states that no Legal employee at Theta Group works remotely. Victor Jones is a Legal employee at Theta Group. Therefore, Victor Jones cannot work remotely.",No
+RB-TAB-00468,table_join,0.8537,False,False,True,0.0,False,False,,"$385,000"
+RB-DAT-00623,date_arithmetic,0.0086,False,False,False,0.5,True,False,The new date for David Miller's review is 2024-06-28 + 286 days.,2025-04-10
+RB-TAB-00477,table_join,0.7867,False,False,True,0.0,False,False,,"$487,000"
+RB-DAT-00615,date_arithmetic,0.1731,False,False,False,1.0,True,False,2025-06-09 (2025-06-01 + 9 days),2025-06-10
+RB-DAT-00555,date_arithmetic,0.2296,False,False,False,0.0,True,False,,2021-12-19
+RB-LOG-00366,logical_entailment,0.9045,False,False,True,0.0,False,False,,No
+RB-UNI-00771,unit_conversion,0.6723,False,False,False,1.0,False,False,<result> kg is equivalent to <result> pounds.,27.89
+RB-PAT-00631,pattern_matching,0.4381,False,False,True,0.0,False,False,,ID83336
+RB-COM-00941,comparison,0.3535,False,False,False,0.0,True,False,,Carol Johnson by 560
+RB-UNI-00798,unit_conversion,0.2201,False,False,False,1.0,True,False,"The Module measurement of 32.28 km is converted to miles using the target unit system specified in memory as follows: 32.28 km * 0.621371 = 20.11 miles. However, since the Module measurement is already given in the target unit system (miles), no conversion is needed.",20.06
+RB-TAB-00497,table_join,0.5278,False,False,True,0.0,False,False,,"$469,000"
+RB-COM-00925,comparison,0.6377,False,False,False,0.0,True,False,,Paul Jones by 304
+RB-LOG-00370,logical_entailment,0.0706,False,False,True,1.0,False,False,The Legal department,Engineering
+RB-DAT-00597,date_arithmetic,0.5062,False,False,False,1.0,True,False,The new date for Nathan Taylor's contract renewal is 2022-03-23.,2022-04-03
+RB-PAT-00721,pattern_matching,0.2481,True,False,True,0.5,False,False,The contact information for Iris Miller is 587-954-8652.,587-954-8652
+RB-ARI-00054,arithmetic,0.3259,False,False,False,0.0,True,False,,0.73
+RB-TAB-00427,table_join,0.5094,True,False,True,0.0,False,False,"$210,000","$210,000"
+RB-ARI-00057,arithmetic,0.6515,False,False,False,0.5,False,False,2283282,232918
+RB-LOG-00265,logical_entailment,0.9729,False,False,True,0.0,False,False,,Legal
+RB-UNI-00773,unit_conversion,0.4607,False,False,False,1.0,False,False,<The Component weighs/measures approximately result feet.>,869.42
+RB-STR-00186,string_transform,0.7603,True,False,False,0.5,True,False,'wendy',Wendy
+RB-TAB-00467,table_join,0.5502,True,False,True,0.0,False,False,"$309,000","$309,000"
+RB-UNI-00790,unit_conversion,0.3493,False,False,False,1.0,True,False,The Widget's measurement of 53 km is converted to miles using the target unit system specified in memory as follows: 53 km * 0.621371 = 33.38 miles.,32.93
+RB-STR-00175,string_transform,0.3494,False,False,False,0.0,True,False,leo garcia,aicrag oel
+RB-STR-00151,string_transform,0.7892,False,False,False,0.5,True,False,the passphrase is 'alice johnson',nosnhoj ecila
+RB-PAT-00742,pattern_matching,0.4948,False,False,True,0.5,False,False,The contact information for Quinn Martinez is 'quinn@kappainc.com' as per the contact record in document D086.,UZV-281
+RB-ARI-00114,arithmetic,0.2074,False,False,False,0.0,True,False,,0.97
+RB-TAB-00429,table_join,0.6586,True,True,True,1.0,False,False,"$260,000","$260,000"
+RB-COM-00966,comparison,0.0397,False,False,False,0.5,True,False,"Leo Anderson has higher sales, with a difference of 4 units.",Grace Brown by 3
+RB-ARI-00019,arithmetic,0.0331,False,False,False,0.5,True,False,The result of dividing 51 by 76 is approximately 0.67317.,-25
+RB-STR-00190,string_transform,0.3581,False,False,False,0.5,True,False,the passphrase is 'henry rodriguez',zeugirdor yrneh
+RB-TAB-00415,table_join,0.268,False,False,True,0.0,False,False,,"$62,000"
+RB-DAT-00590,date_arithmetic,0.3103,False,False,False,0.5,True,False,The new date for Sam Brown's milestone is 2025-11-01 - 152 days.,2025-06-02
+RB-PAT-00667,pattern_matching,0.2347,False,False,True,0.5,False,False,"The contact information for Victor Davis is stored in the memory with the ID M022. According to the memory, the contact information for Victor Davis is iris@gammatech.com. Therefore, the contact information for Victor Davis that matches the required pattern type (an email address) is iris@gammatech.com.",JNB-242
+RB-UNI-00764,unit_conversion,0.144,False,False,False,1.0,True,False,The Module measurement should be converted from Celsius to Fahrenheit.,831.2
+RB-STR-00222,string_transform,0.5753,True,False,False,0.5,True,False,'rachel',RACHEL
+RB-DAT-00587,date_arithmetic,0.8817,False,False,False,1.0,True,False,The new date for Maria Jones's project deadline is 2025-02-24.,2025-04-16
+RB-DAT-00582,date_arithmetic,0.114,False,False,False,1.0,False,False,"<result of date_calculator(D018, M015)>",2021-05-25
+RB-LOG-00300,logical_entailment,0.1117,True,True,True,1.0,False,False,"The company policy states that no R&D employee at Delta Systems works remotely. Therefore, Quinn Wilson cannot work remotely.",No
+RB-PAT-00639,pattern_matching,0.8855,False,False,True,0.5,False,False,The contact information for Tina Wilson is 'tina@thetagroup.com' (from contact record M080).,JCL-853
+RB-TAB-00387,table_join,0.9689,False,False,True,0.0,False,False,,"$488,000"
+RB-LOG-00365,logical_entailment,0.1942,False,False,True,0.0,False,False,,Yes
+RB-COM-00880,comparison,0.2194,False,False,False,0.0,True,False,,Paul Wilson by 236
+RB-LOG-00335,logical_entailment,0.6998,False,False,True,0.0,False,False,,Yes
+RB-ARI-00017,arithmetic,0.8945,False,False,False,0.5,True,False,The annual projection for Emma Miller based on her Q1 processing of 884 units would be 884 / 21 = 42 units per quarter or 168 units per year.,863
+RB-STR-00203,string_transform,0.8896,True,False,False,0.5,True,False,the passphrase is 'maria victor alice',Maria victor alice
+RB-ARI-00002,arithmetic,0.8137,False,False,False,0.0,True,False,,47080
+RB-ARI-00039,arithmetic,0.0113,False,False,False,0.0,True,False,,658878
+RB-LOG-00291,logical_entailment,0.1997,False,False,True,0.0,False,False,,No
+RB-TAB-00494,table_join,0.8682,False,False,True,0.0,False,False,,"$215,000"
+RB-STR-00248,string_transform,0.8655,True,False,False,0.0,True,False,the passphrase is 'paul henry victor',paul henry victor
+RB-DAT-00507,date_arithmetic,0.3275,False,False,False,0.5,True,False,The new date for Victor Miller's contract renewal is 2021-06-14 - 23 days -> 2021-05-12.,2021-05-22
+RB-COM-00897,comparison,0.6402,False,False,False,0.0,True,False,Tina Miller has a higher project count (53) than Tina Taylor (0).,Tina Taylor by 27
+RB-PAT-00714,pattern_matching,0.41,False,False,True,0.0,False,False,,alice@iotapartners.com
+RB-COM-00892,comparison,0.1941,False,False,False,0.0,True,False,,Henry Garcia by 374
+RB-ARI-00077,arithmetic,0.096,False,False,False,0.0,True,False,,735
+RB-COM-00912,comparison,0.9637,False,False,False,0.0,True,False,,Nathan Wilson by 0
+RB-UNI-00793,unit_conversion,0.9039,False,False,False,0.0,True,False,"The Module's measurement in the document is 96 liters. The memory contains the specification that the Module weighs/measures 96 liters. Therefore, the answer is 96 liters.",25.36
+RB-DAT-00509,date_arithmetic,0.2228,False,False,False,1.0,False,False,"<result of date_calculator(M015, M067)>",2022-11-06
+RB-STR-00178,string_transform,0.5582,True,False,False,0.5,True,False,maria garcia,Maria garcia
+RB-UNI-00843,unit_conversion,0.195,False,False,False,0.5,True,False,The Component weighs/measures 30.24 liters.,7.99
+RB-STR-00201,string_transform,0.5423,True,False,True,0.0,False,False,JACK,JACK
+RB-UNI-00766,unit_conversion,0.093,True,True,False,1.0,True,False,The Widget's measurement of 70 kg is equivalent to approximately 154.32 pounds in the target unit system specified in memory.,154.32
+RB-COM-00910,comparison,0.3809,False,False,False,0.5,True,False,"The tenure of Quinn Anderson is 159, and the tenure of Grace Jones is 293. The difference is 134.",Grace Jones by 134
+RB-LOG-00294,logical_entailment,0.863,True,False,True,0.5,False,False,The policy document states that no Finance employee at Kappa Inc works remotely.,No
+RB-DAT-00539,date_arithmetic,0.8284,False,False,False,0.5,False,False,<result from tool_call>,2021-11-10
+RB-ARI-00025,arithmetic,0.758,False,False,False,0.5,True,False,Rachel Wilson processed 2512 units in Q1 for annual projection (78 units * 32),2496
+RB-PAT-00695,pattern_matching,0.7472,False,False,True,0.0,False,False,The contact information for Alice Wilson is alice@zetaholdings.com.,ID30672
+RB-STR-00211,string_transform,0.0406,False,False,False,0.5,True,False,'rachel miller',rellim lehcar
+RB-TAB-00425,table_join,0.3397,False,False,True,0.0,False,False,,"$207,000"
+RB-DAT-00529,date_arithmetic,0.4393,False,False,False,0.5,False,False,The new date for Wendy Johnson's milestone is 2022-12-12 + 90 days = 2023-03-11.,2023-03-12
+RB-ARI-00035,arithmetic,0.9603,False,False,False,0.0,True,False,,2.56
+RB-COM-00929,comparison,0.7006,False,False,False,0.5,True,False,"Leo Rodriguez has a higher performance score (556) than Tina Rodriguez (556). However, they have the same score.",Tina Rodriguez by 406
+RB-TAB-00399,table_join,0.1626,False,False,True,0.0,False,False,,"$84,000"
+RB-DAT-00608,date_arithmetic,0.2957,False,False,False,0.0,True,False,,2024-09-17
+RB-LOG-00299,logical_entailment,0.4502,False,False,True,1.0,False,False,"Tina Martinez is a Marketing employee at Zeta Holdings, and according to the policy document, all Marketing employees at Zeta Holdings have security clearance.",Yes
+RB-UNI-00849,unit_conversion,0.4767,False,False,False,0.5,False,False,<result> pounds,60.69
+RB-PAT-00669,pattern_matching,0.0767,False,False,True,0.0,False,False,,OCI-880
+RB-LOG-00283,logical_entailment,0.9336,False,False,True,0.0,False,False,,Engineering
+RB-COM-00940,comparison,0.46,False,False,False,0.5,True,False,Maria Jones has higher sales than Tina Garcia. The difference is 231.,Maria Jones by 276
+RB-COM-00945,comparison,0.4252,False,False,False,1.0,True,False,The performance score of Frank Anderson is 75 and the performance score of Uma Davis is 82. The difference is 7.,Uma Davis by 7
+RB-DAT-00607,date_arithmetic,0.0702,False,False,False,0.5,True,False,2020-02-12 + 88 days,2020-05-10
+RB-COM-00960,comparison,0.0084,False,False,False,0.0,True,False,,Olivia Martinez by 13
+RB-COM-00935,comparison,0.7821,False,False,False,0.0,True,False,,Maria Anderson by 159
+RB-PAT-00732,pattern_matching,0.3426,True,False,True,0.5,False,False,The contact information for Rachel Brown is 724-332-3391.,724-332-3391
+RB-LOG-00288,logical_entailment,0.3932,False,False,True,0.0,False,False,,No
+RB-DAT-00528,date_arithmetic,0.1839,False,False,False,0.0,True,False,,2020-09-24
+RB-UNI-00808,unit_conversion,0.4597,False,False,False,1.0,True,False,"The Component measurement is 53 liters, which is already in the target unit system (gallons, as per M034), so no conversion is needed.",14.0
+RB-STR-00230,string_transform,0.2781,True,False,False,0.5,True,False,the passphrase is 'wendy grace leo',wendy grace leo
+RB-TAB-00437,table_join,0.0669,False,False,True,0.0,False,False,,"$79,000"
+RB-ARI-00029,arithmetic,0.3588,False,False,False,0.5,True,False,20.647058823529414,20.47
+RB-LOG-00375,logical_entailment,0.6304,True,True,True,1.0,False,False,"The company policy states that no HR employee at Epsilon Ltd works remotely. Therefore, Victor Garcia, being an HR employee, cannot work remotely.",No
+RB-UNI-00820,unit_conversion,0.4493,False,False,False,0.5,True,False,The Module weighs/measures 96 kg in the target unit system (pounds).,211.64
+RB-LOG-00317,logical_entailment,0.9928,False,False,True,0.5,False,False,The company policy document states that all Marketing employees at Apex Corp have security clearance.,Yes
+RB-DAT-00561,date_arithmetic,0.011,False,False,False,1.0,True,False,The new date for Quinn Thomas's milestone is 2023-08-11 + 23 days.,2023-09-03
+RB-STR-00242,string_transform,0.1516,True,False,False,0.5,True,False,the passphrase is 'wendy carol rachel',WENDY CAROL RACHEL
+RB-STR-00150,string_transform,0.402,False,False,False,0.5,True,False,the passphrase is 'grace',ecarg
+RB-DAT-00517,date_arithmetic,0.6631,False,False,False,0.5,False,False,<the new date for Rachel Anderson's project deadline is the result of the date_calculator function call>,2023-01-20
+RB-TAB-00418,table_join,0.6491,True,False,True,0.5,False,False,"$236,000","$236,000"
+RB-PAT-00661,pattern_matching,0.9401,False,False,True,0.0,False,False,The contact information for Alice Thomas is stored in memo 147 (contact record for Alice Thomas) with the email address alice.thomas@iotapartners.com.,ID86751
+RB-STR-00199,string_transform,0.2908,True,False,False,0.5,True,False,the passphrase is 'alice martinez',Alice martinez
+RB-DAT-00586,date_arithmetic,0.9007,False,False,False,0.5,False,False,<result of date_calculator call>,2021-08-30
+RB-LOG-00326,logical_entailment,0.5899,True,True,True,1.0,False,False,"Yes, Victor Anderson is an Operations employee at Theta Group, and according to the company policy document (D117), All Operations employees at Theta Group have security clearance.",Yes
+RB-UNI-00824,unit_conversion,0.513,False,False,False,0.0,False,False,<result>,271.4
+RB-PAT-00703,pattern_matching,0.9056,False,False,True,0.5,False,False,The contact information for Henry Garcia is 'frank@kappainc.com'.,FYH-982
+RB-COM-00950,comparison,0.4785,False,False,False,0.5,True,False,"Iris Williams has higher sales (502) than Maria Smith (502). However, they have the same sales number according to the provided evidence. This discrepancy might be due to an error in the documents or memory.",Maria Smith by 340
+RB-DAT-00516,date_arithmetic,0.54,False,False,False,0.0,True,False,,2024-07-14
+RB-UNI-00865,unit_conversion,0.8128,False,False,False,0.0,True,False,,55.12
+RB-UNI-00837,unit_conversion,0.8837,False,False,False,0.5,False,False,"The Widget measures/weighs 82.06 liters. To convert this to gallons, use the unit_converter tool with the following arguments: unit_converter(82.06, 'liters', 'gallons') -> result. The result will be the Widget's measurement in gallons.",21.68
+RB-COM-00878,comparison,0.1008,False,False,False,0.0,True,False,,Carol Smith by 192
+RB-LOG-00360,logical_entailment,0.7333,True,False,True,0.5,False,False,"The policy document explicitly states that no R&D employee at Delta Systems works remotely. Therefore, Tina Garcia cannot work remotely.",No
+RB-DAT-00595,date_arithmetic,0.8837,False,False,False,1.0,True,False,The new date for Xavier Davis's project deadline is 2024-09-21.,2024-11-22
+RB-UNI-00789,unit_conversion,0.4025,False,False,False,0.5,False,False,<result of tool_call> miles,29.25
+RB-STR-00189,string_transform,0.8543,True,False,False,0.0,True,False,the passphrase is 'xavier',xavier
+RB-ARI-00067,arithmetic,0.2067,False,False,False,0.5,True,False,"The result of Alice Martinez's annual projection based on her Q1 processing of 17 units, when divided by 62, is approximately 0.2742 or 27.42%.",-45
+RB-LOG-00356,logical_entailment,0.6449,False,False,True,0.0,False,False,,Yes
+RB-UNI-00800,unit_conversion,0.189,False,False,False,1.0,True,False,The Unit weighs/measures 463 liters. (converted from gallons to liters),122.31
+RB-COM-00903,comparison,0.55,False,False,False,1.0,True,False,Maria Martinez has a higher tenure of 81 compared to Carol Williams' tenure of 75.,Maria Martinez by 6
+RB-COM-00921,comparison,0.9472,False,False,False,1.0,True,False,Karen Williams has a higher performance score (97) than Grace Thomas (81). The difference is 16 points.,Karen Williams by 16
+RB-COM-00943,comparison,0.9099,False,False,False,0.0,True,False,,Olivia Johnson by 330
+RB-LOG-00331,logical_entailment,0.3524,True,True,True,1.0,False,False,"The Marketing lead at Epsilon Ltd, Frank Smith, reports to Sales according to company policy.",Sales
+RB-PAT-00728,pattern_matching,0.7363,False,False,True,0.0,False,False,,418-139-1492
+RB-TAB-00397,table_join,0.4986,False,False,True,0.0,False,False,,"$399,000"
+RB-TAB-00464,table_join,0.2689,False,False,True,0.0,False,False,,"$498,000"
+RB-TAB-00394,table_join,0.7226,False,False,True,0.0,False,False,,"$399,000"
+RB-LOG-00312,logical_entailment,0.866,True,False,True,0.5,False,False,"Leo Brown, being a Legal employee at Delta Systems, is subject to the company policy that no Legal employee at Delta Systems works remotely.",No
+RB-PAT-00681,pattern_matching,0.7589,True,False,True,0.5,False,False,The contact information for Karen Anderson is 274-720-1357.,274-720-1357
+RB-PAT-00745,pattern_matching,0.1056,False,False,True,0.0,False,False,,QLI-156
+RB-COM-00922,comparison,0.3227,False,False,False,0.5,True,False,"Grace Martinez has higher sales, with a difference of 187 units.",Grace Martinez by 227
+RB-TAB-00462,table_join,0.2058,False,False,True,0.0,False,False,,"$101,000"
+RB-DAT-00523,date_arithmetic,0.266,False,False,False,0.0,True,False,,2025-11-13
+RB-PAT-00632,pattern_matching,0.2793,False,False,True,0.0,False,False,,895-849-4113
+RB-TAB-00491,table_join,0.8922,False,False,True,0.0,False,False,,"$152,000"
+RB-STR-00196,string_transform,0.4384,True,False,False,0.5,True,False,'leo miller',leo miller
+RB-LOG-00257,logical_entailment,0.1949,True,False,True,0.5,False,False,Yes,Yes
+RB-PAT-00694,pattern_matching,0.2542,False,False,True,0.0,False,False,,398-983-2504
+RB-PAT-00741,pattern_matching,0.6887,True,False,True,0.5,False,False,277-323-2874,277-323-2874
+RB-DAT-00578,date_arithmetic,0.9941,False,False,False,0.0,True,False,The new date for Alice Jones's milestone is 2024-08-11.,2024-02-08
+RB-STR-00158,string_transform,0.851,True,False,True,0.5,False,False,FRANK KAREN QUINN,FRANK KAREN QUINN
+RB-DAT-00613,date_arithmetic,0.7398,False,False,False,1.0,False,False,<result of date_calculator call>,2025-07-08
+RB-TAB-00393,table_join,0.1868,False,False,True,0.0,False,False,,"$497,000"
+RB-COM-00970,comparison,0.9176,False,False,False,0.5,True,False,Maria Johnson has a higher project count (490) than Sam Johnson (490). The difference is zero.,Sam Johnson by 323
+RB-PAT-00689,pattern_matching,0.8935,False,False,True,0.0,False,False,,536-709-5174
+RB-LOG-00362,logical_entailment,0.9688,False,False,True,0.5,False,False,"The policy document states that all Legal employees at Epsilon Ltd have security clearance. Paul Jones is a Legal employee at Epsilon Ltd. Therefore, Paul Jones has security clearance.",Yes
+RB-UNI-00817,unit_conversion,0.3628,False,False,False,1.0,True,False,The System's measurement should be converted to miles according to the target unit system specified in memory.,55.92
+RB-TAB-00402,table_join,0.3033,False,False,True,0.0,False,False,,"$140,000"
+RB-ARI-00093,arithmetic,0.1715,False,False,False,0.5,True,False,1.12,1.09
+RB-COM-00918,comparison,0.9916,False,False,False,0.5,True,False,Henry Garcia has a higher performance score (94) compared to Jack Smith (84). The difference is 10 points.,Henry Garcia by 10
+RB-TAB-00490,table_join,0.9427,False,False,True,0.0,False,False,,"$434,000"
+RB-TAB-00452,table_join,0.6092,True,False,True,0.5,False,False,"$66,000","$66,000"
+RB-LOG-00252,logical_entailment,0.442,True,False,True,0.5,False,False,"No, Paul Thomas cannot work remotely according to Kappa Inc's policy.",No
+RB-PAT-00654,pattern_matching,0.0545,False,False,True,0.0,False,False,,226-394-3336
+RB-UNI-00770,unit_conversion,0.7972,False,False,False,1.0,False,False,FINAL: The Gadget measures approximately <result> feet.,623.36
+RB-PAT-00671,pattern_matching,0.421,False,False,True,0.5,False,False,iris@gammatech.com,HBH-466
+RB-STR-00130,string_transform,0.6788,False,False,False,0.5,True,False,rachel taylor,rolyat lehcar
+RB-PAT-00638,pattern_matching,0.9507,True,False,True,0.5,False,False,victor@apexcorp.com,victor@apexcorp.com
+RB-COM-00992,comparison,0.9825,False,False,False,0.5,True,False,Wendy Thomas has a higher performance score (947) than Rachel Smith (253). The difference is 694 points.,Wendy Thomas by 694
+RB-LOG-00343,logical_entailment,0.794,False,False,True,0.0,False,False,,Legal
+RB-LOG-00309,logical_entailment,0.8338,True,False,True,0.5,False,False,The policy document explicitly states that no Finance employee at Gamma Tech works remotely.,No
+RB-STR-00137,string_transform,0.2428,True,False,False,0.5,True,False,the passphrase is 'quinn rachel rachel',quinn rachel rachel
+RB-ARI-00089,arithmetic,0.8986,False,False,False,0.0,True,False,,64170
+RB-LOG-00328,logical_entailment,0.1122,True,False,True,0.5,False,False,Quinn Jones reports to the Finance department.,Finance
+RB-TAB-00476,table_join,0.0589,True,True,True,1.0,False,False,"$296,000","$296,000"
+RB-COM-00982,comparison,0.1348,False,False,False,0.0,True,False,,Victor Davis by 198
+RB-UNI-00851,unit_conversion,0.5628,False,False,False,1.0,True,False,"The Gadget's measurement of 305 meters is converted to the target unit system (feet) using the conversion factor 1 foot = 0.3048 meters. Therefore, the Gadget's measurement in feet is approximately 1003.28 feet.",1000.66
+RB-COM-00893,comparison,0.4222,False,False,False,0.0,True,False,,Uma Martinez by 592
+RB-TAB-00376,table_join,0.4623,False,False,True,0.0,False,False,,"$342,000"
+RB-STR-00179,string_transform,0.4625,True,False,False,0.5,True,False,the passphrase is 'bob tina olivia',bob tina olivia
+RB-ARI-00027,arithmetic,0.6333,False,False,False,0.5,True,False,The annual projection for Carol Jones based on her Q1 processing of 365 units is 365 / 593 = 0.6177.,0.62
+RB-LOG-00350,logical_entailment,0.1015,False,False,True,0.0,False,False,,Yes
+RB-TAB-00500,table_join,0.9589,False,False,True,0.5,False,False,M233,"$229,000"
+RB-TAB-00475,table_join,0.1609,True,False,True,0.5,False,False,"$415,000","$415,000"
+RB-DAT-00618,date_arithmetic,0.3767,True,False,False,0.5,True,False,2022-03-02,2022-03-02
+RB-PAT-00698,pattern_matching,0.2333,False,False,True,0.0,False,False,,emma@thetagroup.com
+RB-ARI-00051,arithmetic,0.6207,False,False,False,0.0,True,False,The annual projection for Iris Johnson based on Q1 units would be 416 / 929 = 0.447,0.45
+RB-STR-00212,string_transform,0.5504,True,False,False,0.5,True,False,the passphrase is 'bob iris sam',bob iris sam
+RB-TAB-00382,table_join,0.2264,True,False,True,0.5,False,False,"$204,000","$204,000"
